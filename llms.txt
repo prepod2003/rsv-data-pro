@@ -1,0 +1,95 @@
+# MCP:RSV Data Pro — документация для ИИ-агентов (версия 2.25.0)
+
+> MCP:RSV Data Pro — MCP-сервер, чат-ассистент и дашборды для работы ИИ с данными
+> работающей базы 1С:Предприятие (чтение, типовые и регламентированные отчёты, безопасная
+> запись с предпросмотром и подтверждением, обезличивание, аудит).
+
+## Как читать это руководство ИИ-агенту
+
+- Выберите нужный раздел из списка ниже и откройте его отдельный `.md`-файл —
+  каждый файл компактный (2–30 КБ) и загружается целиком без обрезки.
+- Полное руководство одним файлом Markdown (~651 КБ): https://prepod2003.github.io/rsv-data-pro/guide.md
+- Веб-версия руководства (с иллюстрациями и анкетой): https://prepod2003.github.io/rsv-data-pro/guide.html
+- Справочник инструментов MCP (чистый Markdown, ~71 КБ): https://prepod2003.github.io/rsv-data-pro/tools.md
+- Справочник инструментов MCP (веб-версия): https://prepod2003.github.io/rsv-data-pro/tools.html
+- Главная страница, скачивание и тарифы: https://prepod2003.github.io/rsv-data-pro/
+- Кейсы использования: https://prepod2003.github.io/rsv-data-pro/cases.html
+
+## Введение
+
+- [1. Что это и зачем](https://prepod2003.github.io/rsv-data-pro/guide-md/about.md) (10 КБ)
+- [2. Как работает программа](https://prepod2003.github.io/rsv-data-pro/guide-md/how.md) (21 КБ)
+
+## Быстрый старт
+
+- [3. Быстрый старт за 5 минут](https://prepod2003.github.io/rsv-data-pro/guide-md/quickstart.md) (14 КБ)
+- [Как внедрить в компании самостоятельно](https://prepod2003.github.io/rsv-data-pro/guide-md/self-setup.md) (18 КБ)
+- [4. Что нужно для работы](https://prepod2003.github.io/rsv-data-pro/guide-md/requirements.md) (8 КБ)
+
+## Установка и обновление
+
+- [5. Установка расширения в базу](https://prepod2003.github.io/rsv-data-pro/guide-md/install-ext.md) (9 КБ)
+- [Подключение в конфигурациях с обычными формами](https://prepod2003.github.io/rsv-data-pro/guide-md/ordinary-forms.md) (9 КБ)
+- [6. Программа подключения ставится сама](https://prepod2003.github.io/rsv-data-pro/guide-md/install-app.md) (9 КБ)
+- [7. Как обновиться на новую версию](https://prepod2003.github.io/rsv-data-pro/guide-md/update.md) (23 КБ)
+- [8. Лицензия, пробный период и тарифы](https://prepod2003.github.io/rsv-data-pro/guide-md/license.md) (37 КБ)
+
+## Подключение ИИ-клиента
+
+- [9. Подключение: одна настройка на все ваши базы](https://prepod2003.github.io/rsv-data-pro/guide-md/connect.md) (5 КБ)
+- [10. Два режима подключения](https://prepod2003.github.io/rsv-data-pro/guide-md/connect-modes.md) (4 КБ)
+- [11. Настройка вашего ИИ-клиента](https://prepod2003.github.io/rsv-data-pro/guide-md/clients.md) (9 КБ)
+
+## Несколько баз
+
+- [12. Несколько баз на одном компьютере](https://prepod2003.github.io/rsv-data-pro/guide-md/multi-base.md) (27 КБ)
+
+## Связь с базой
+
+- [13. Два способа связи с базой](https://prepod2003.github.io/rsv-data-pro/guide-md/base-link.md) (14 КБ)
+- [14. Проверка связи и пароль базы](https://prepod2003.github.io/rsv-data-pro/guide-md/base-check.md) (21 КБ)
+- [15. Работа через прокси](https://prepod2003.github.io/rsv-data-pro/guide-md/proxy.md) (6 КБ)
+
+## Безопасность
+
+- [16. Как устроена защита](https://prepod2003.github.io/rsv-data-pro/guide-md/security.md) (10 КБ)
+- [17. Настройка доступа: кому что можно](https://prepod2003.github.io/rsv-data-pro/guide-md/rights.md) (15 КБ)
+- [18. Предпросмотр и подтверждение изменений](https://prepod2003.github.io/rsv-data-pro/guide-md/preview.md) (20 КБ)
+- [19. Обезличивание персональных данных](https://prepod2003.github.io/rsv-data-pro/guide-md/anonymize.md) (16 КБ)
+- [20. Правила обезличивания: что закрывать в вашей базе](https://prepod2003.github.io/rsv-data-pro/guide-md/anonymize-rules.md) (27 КБ)
+- [21. Аудит: что и где записывается](https://prepod2003.github.io/rsv-data-pro/guide-md/audit.md) (6 КБ)
+
+## Настройки
+
+- [22. Настройки программы](https://prepod2003.github.io/rsv-data-pro/guide-md/settings.md) (13 КБ)
+
+## Отчёты
+
+- [23. Готовые отчёты вашей конфигурации](https://prepod2003.github.io/rsv-data-pro/guide-md/reports.md) (10 КБ)
+- [24. Отчёты для ИИ-агента: свой список](https://prepod2003.github.io/rsv-data-pro/guide-md/reports-curated.md) (9 КБ)
+- [25. Регламентированная отчётность](https://prepod2003.github.io/rsv-data-pro/guide-md/regulated.md) (18 КБ)
+
+## Дашборды
+
+- [26. Дашборды: цифры базы на одной странице](https://prepod2003.github.io/rsv-data-pro/guide-md/dashboards.md) (20 КБ)
+
+## Чат и мессенджеры
+
+- [27. Чат-ассистент прямо в 1С](https://prepod2003.github.io/rsv-data-pro/guide-md/chat.md) (65 КБ)
+- [Kimi с MCP:RSV Data Pro](https://prepod2003.github.io/rsv-data-pro/guide-md/kimi.md) (6 КБ)
+- [Qwen в чате 1С](https://prepod2003.github.io/rsv-data-pro/guide-md/qwen.md) (5 КБ)
+- [28. Telegram](https://prepod2003.github.io/rsv-data-pro/guide-md/messengers.md) (36 КБ)
+
+## Администратору
+
+- [29. База на другом компьютере или на сервере](https://prepod2003.github.io/rsv-data-pro/guide-md/remote.md) (16 КБ)
+- [30. Программа на сервере, ИИ-клиент на другом компьютере](https://prepod2003.github.io/rsv-data-pro/guide-md/remote-net.md) (24 КБ)
+- [Подключение через SSH-туннель (Windows-сервер без веб-публикации)](https://prepod2003.github.io/rsv-data-pro/guide-md/remote-ssh.md) (17 КБ)
+- [31. Когда программа работает, а когда выключается](https://prepod2003.github.io/rsv-data-pro/guide-md/lifecycle.md) (10 КБ)
+
+## Справочное
+
+- [32. Примеры фраз агенту](https://prepod2003.github.io/rsv-data-pro/guide-md/examples.md) (12 КБ)
+- [33. Частые вопросы](https://prepod2003.github.io/rsv-data-pro/guide-md/faq.md) (22 КБ)
+- [34. Если что-то не работает](https://prepod2003.github.io/rsv-data-pro/guide-md/troubleshooting.md) (28 КБ)
+- [35. Что продукт не делает](https://prepod2003.github.io/rsv-data-pro/guide-md/limits.md) (6 КБ)
